@@ -9,5 +9,5 @@ El presente repositorio contiene el código fuente de un bot de Telegram destina
 4. Ir a la carpeta principal del proyecto usando la terminal de su sistema operativo y ejecutar el archivo `botController.py` ingresando el siguiente comando:  
 `py botController.py`   
 Este archivo deberá ser ejecutado cada vez que se desee usar el bot y debe mantenerse ejecutando mientras este se esté usando.
-5. Ingresar al link `t.me/tsk_mngr_bot`, abrir el bot en Telegram e introducir el comando `/start` en el chat para poner a funcionar el bot; este comando deberá ser ingresado cada vez que se ponga en funcionamiento el bot.
+5. Ingresar al link `t.me/tsk_mngr_bot`, abrir el bot en Telegram e introducir el comando `/start` en el chat para poner a funcionar el bot. Este comando deberá ser ingresado cada vez que se ponga en funcionamiento el bot.
 6. A partir de ahora podrá ingresar tareas al bot con el comando `/Crear`, ver las tareas agendadas con `/Visualizar`, eliminar tareas con `/Eliminar` y modificar tareas con `/Editar`. Para información más detallada acerca de las interacciones con el bot, vea nuestra [guía de funcionalidades](https://github.com/diego-venegas/TaskManager-Telegram_bot/wiki/Gu%C3%ADa-de-funcionalidades).
