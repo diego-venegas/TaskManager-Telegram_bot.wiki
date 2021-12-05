@@ -1,6 +1,6 @@
 Por medio de la interacción con el bot, los usuarios pueden administrar de manera fácil e interactiva sus tareas pendientes. Actualmente el bot cuenta con las siguientes funcionalidades:
 
-# Agregar tarea:
+# Agregar tarea
 Es posible agregar una tarea pendiente a la lista de tareas mantenida por el bot mediante el comando `/Crear`. La secuencia es la siguiente:
 1. Se ingresa el comando `/Crear` en el chat del bot.
 2. Se ingresa el nombre de la tarea a agendar. El nombre de cada tarea debe ser de largo mínimo de 4 caracteres y ser único, de lo contrario, el bot pedirá ingresar otro nombre para la tarea.
@@ -8,6 +8,16 @@ Es posible agregar una tarea pendiente a la lista de tareas mantenida por el bot
 4. Se ingresa la fecha de la tarea. La fecha debe tener formato DD/MM/AAAA hh:mm y ser mayor a la fecha actual, de lo contrario, el bot pedirá ingresar otra fecha para la tarea.
 5. La tarea se ha creado exitosamente y ha sido guardada en la lista de tareas, donde estas se organizan desde la de la fecha más cercana hasta la de la fecha más lejana.
 
-# Recordatorio de tarea:
-Cada tarea agregada al bot tiene una fecha asociada, y una vez que se alcance dicha fecha, el bot automáticamente entregará al usuario la tarea a modo de recordatorio y la eliminará de la lista de tareas pendientes.
+# Ver lista de tareas agendadas
+Es posible ver la lista de tareas pendientes del bot ingresando el comando `/Visualizar`. Esto hará que el bot retorne una lista vertical ordenada desde la tarea con la fecha más próxima hasta la tarea con la fecha más lejana, donde cada tarea tiene el formato:  
+> *Dia: DD/MM/AAAA*  
+*>Nombre de la Tarea< (hh:mm)*  
+*Descripción de la tarea*
+
+# Recordatorio de tarea
+Cada tarea agregada al bot tiene una fecha asociada, y una vez que se alcance dicha fecha, el bot automáticamente entregará al usuario la tarea a modo de recordatorio y la eliminará de la lista de tareas pendientes. El resultado será algo de la siguiente forma:
+> *Tarea ha finalizado:*        
+*Dia: DD/MM/AAAA*  
+*>Nombre de la Tarea< (hh:mm)*  
+*Descripción de la tarea*
 
