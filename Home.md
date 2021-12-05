@@ -7,6 +7,6 @@ El presente repositorio contiene el código fuente de un bot de Telegram destina
 3. Instalar la libreria python-telegram-bot ingresando el siguiente comando en la terminal de su sistema operativo:\
 `pip3 install python-telegram-bot`
 4. Ir a la carpeta principal del proyecto usando la terminal de su sistema operativo y ejecutar el archivo `botController.py` ingresando el siguiente comando:  
-`python3 botController.py`   
+`py botController.py`   
 Este archivo deberá ser ejecutado cada vez que se desee usar el bot y mantenerse ejecutando mientras este se esté usando.
 5. Ingresar al link `t.me/tsk_mngr_bot`, abrir el bot en Telegram e introducir el comando `/start` en el chat para poner a funcionar el bot; este comando deberá ser ingresado cada vez que se ponga en funcionamiento el bot.
