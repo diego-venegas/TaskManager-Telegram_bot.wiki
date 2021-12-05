@@ -21,3 +21,13 @@ Cada tarea agregada al bot tiene una fecha asociada, y una vez que se alcance di
 *>Nombre de la Tarea< (hh:mm)*  
 *Descripción de la tarea*
 
+# Modificar tarea
+Es posible modificar los datos de cualquiera de las tareas guardadas en la lista del bot ingresando el comando `/Editar`. La secuencia es la siguiente:
+1. Se ingresa el comando `/Editar` en el chat del bot.
+2. Se ingresa el nombre de la tarea cuyos datos se quieren modificar. Si no se encuentra la tarea indicada, el bot retorna un mensaje pidiendo intentar de nuevo; el bot distingue mayúsculas de minúsculas en los nombres de las tareas, por lo que es necesario ingresar el nombre exacto de la tarea que se quiere modificar.
+3. El bot pregunta si se quiere cambiar el nombre de la tarea seleccionada. Si se quiere cambiar el nombre, se ingresa el nuevo nombre en el chat del bot, de lo contrario, se ingresa `no`.
+4. El bot pregunta si se quiere cambiar la descripción de la tarea seleccionada. Si se quiere cambiar la descripción, se ingresa la nueva descripción en el chat del bot, de lo contrario, se ingresa `no`.
+5. El bot pregunta si se quiere cambiar la fecha de la tarea seleccionada. Si se quiere cambiar la fecha, se ingresa la nueva fecha en el chat del bot, de lo contrario, se ingresa `no`.
+6. Los cambios son aplicados a la tarea seleccionada, de modo que esta ha sido modificada exitosamente.
+
+
