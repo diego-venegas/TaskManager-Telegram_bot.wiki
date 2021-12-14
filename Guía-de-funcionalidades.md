@@ -18,7 +18,11 @@ Es posible ver la lista de tareas pendientes del bot oprimiendo el botón `Visua
 Cada tarea agregada al bot tiene una fecha asociada y hora, y cada 15 minutos el bot devolverá una lista de tareas que se encuentren a menos de 30 minutos de finalizar, a modo de recordatorio. El resultado será algo de la siguiente forma:
 > *Tareas por finalizar en menos de 30 minutos:*        
 *Dia: DD/MM/AAAA*  
-*>Nombre de la Tarea< (hh:mm)*  
+*>Nombre de la Tarea 1< (hh:mm)*  
+*Descripción de la tarea*
+
+*Dia: DD/MM/AAAA*  
+*>Nombre de la Tarea 2< (hh:mm)*  
 *Descripción de la tarea*
 
 # Finalización de tarea
