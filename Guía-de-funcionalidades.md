@@ -20,7 +20,8 @@ Cada tarea agregada al bot tiene una fecha asociada y hora, y cada 15 minutos el
 *Dia: DD/MM/AAAA*  
 *>Nombre de la Tarea 1< (hh:mm)*  
 *Descripción de la tarea*    
-*Dia: DD/MM/AAAA*  
+
+> *Dia: DD/MM/AAAA*  
 *>Nombre de la Tarea 2< (hh:mm)*  
 *Descripción de la tarea*
 
